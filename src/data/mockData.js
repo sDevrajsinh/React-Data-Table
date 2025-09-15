@@ -1,0 +1,22 @@
+export const mockData = [
+    { firstName: 'John', lastName: 'Doe', age: 28, status: 'Active', visits: 42, progress: 75 },
+    { firstName: 'Jane', lastName: 'Smith', age: 32, status: 'Active', visits: 35, progress: 60 },
+    { firstName: 'Mike', lastName: 'Johnson', age: 45, status: 'Inactive', visits: 12, progress: 30 },
+    { firstName: 'Sarah', lastName: 'Williams', age: 26, status: 'Active', visits: 55, progress: 90 },
+    { firstName: 'Tom', lastName: 'Brown', age: 38, status: 'Pending', visits: 20, progress: 45 },
+    { firstName: 'Emily', lastName: 'Davis', age: 29, status: 'Active', visits: 47, progress: 85 },
+    { firstName: 'Robert', lastName: 'Miller', age: 41, status: 'Inactive', visits: 8, progress: 20 },
+    { firstName: 'Lisa', lastName: 'Wilson', age: 34, status: 'Pending', visits: 25, progress: 55 },
+    { firstName: 'David', lastName: 'Moore', age: 31, status: 'Active', visits: 39, progress: 65 },
+    { firstName: 'Karen', lastName: 'Taylor', age: 27, status: 'Active', visits: 50, progress: 80 },
+    { firstName: 'Michael', lastName: 'Anderson', age: 52, status: 'Inactive', visits: 5, progress: 15 },
+    { firstName: 'Jennifer', lastName: 'Thomas', age: 33, status: 'Active', visits: 44, progress: 70 },
+    { firstName: 'Richard', lastName: 'Jackson', age: 39, status: 'Pending', visits: 18, progress: 40 },
+    { firstName: 'Elizabeth', lastName: 'White', age: 24, status: 'Active', visits: 60, progress: 95 },
+    { firstName: 'William', lastName: 'Harris', age: 46, status: 'Inactive', visits: 10, progress: 25 },
+    { firstName: 'Susan', lastName: 'Martin', age: 35, status: 'Active', visits: 32, progress: 60 },
+    { firstName: 'Joseph', lastName: 'Thompson', age: 43, status: 'Pending', visits: 22, progress: 50 },
+    { firstName: 'Margaret', lastName: 'Garcia', age: 29, status: 'Active', visits: 48, progress: 80 },
+    { firstName: 'Charles', lastName: 'Martinez', age: 37, status: 'Inactive', visits: 15, progress: 35 },
+    { firstName: 'Nancy', lastName: 'Robinson', age: 30, status: 'Active', visits: 40, progress: 65 }
+];

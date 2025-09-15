@@ -1,0 +1,118 @@
+/* App styling */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #d8d8d8;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar {
+  box-shadow: 0 0.125rem 0.25rem rgba(242, 242, 242, 0.075);
+  background-color: #d9cee6;
+  .navbar-brand {
+    font-weight: 600;
+  }
+}
+
+.footer {
+  margin-top: auto;
+  border-top: 1px solid #d8d8d8;
+}
+
+/* Custom styling for Bootstrap components */
+.form-control:focus,
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+// This will respond properly to light/dark mode
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #d8d8d8;
+    color: #000000;
+  }
+
+  .card {
+    background-color: #dedbe3;
+    border-color: #000000;
+  }
+
+  .card-header {
+    background-color: #dedbe3 !important;
+    color: #030303;
+    border-color: #030303;
+  }
+
+  .text-muted {
+    color: #040404 !important;
+  }
+
+  .table {
+    color: #121314;
+
+    thead th {
+      background-color: #d9d3e3 !important;
+      color: #202020;
+    }
+
+    tbody tr {
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.179);
+      }
+
+      &.table-primary {
+        background-color: rgba(212, 212, 212, 0.388);
+        color: #060606;
+
+        &:hover {
+          background-color: rgba(118, 32, 255, 0.259);
+        }
+      }
+    }
+
+    td,
+    th {
+      border-color: #495057;
+    }
+  }
+
+  .form-control,
+  .form-select {
+    background-color: #8587ff4d;
+    border:1px solid #232dea;
+    color: #000000;
+    &::placeholder{
+      color: #000000;
+    }
+
+    &:focus {
+      background-color: #dedbe3;
+      color: #141414;
+    }
+  }
+
+  .input-group-text {
+    background-color: #0f52cf;
+    border-color: #495057;
+    color: #e9ecef;
+  }
+
+  .footer {
+    background-color: #343a40 !important;
+    border-color: #495057;
+
+    .text-muted {
+      color: #e5e9ec !important;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.rounded-card {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.gradient-header {
+  background: linear-gradient(90deg, #6e32b3, #b8329e);
+  color: #fff;
+}
+
+.badge-animated {
+  transition: transform 0.3s ease;
+  &:hover { transform: scale(1.1); }
+}
+
+.progress-gradient {
+  background: linear-gradient(90deg, #6e32b3, #b8329e);
+  transition: width 0.5s ease;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(110, 50, 179, 0.08);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  transform: translateY(-2px);
+}
+
+.floating-btn {
+  position: relative;
+  z-index: 1;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
